@@ -10,7 +10,7 @@
 ## Links
 - **Live Game (GitHub Pages HTTPS):** `https://saafacac222-dotcom.github.io/pulse-relay-game/`
 - **Public Open-Source Repo (MIT):** `https://github.com/saafacac222-dotcom/pulse-relay-game`
-- **Public YouTube Demo Video (< 3 min):** `<PUBLIC_YOUTUBE_URL>`
+- **Public YouTube Demo Video (< 3 min):** `https://youtu.be/h2CjRQup_t8` (`1:41`, Public, HD, channel `hao ren`)
 
 ## Short Tagline
 Zero-install 90s tactical esports booth mini-game with Match Seed Ghost Racing, EMP Pulse, Kiosk Auto-Reset, and a PyCharm-verified 10,000-run fairness & telemetry suite.
