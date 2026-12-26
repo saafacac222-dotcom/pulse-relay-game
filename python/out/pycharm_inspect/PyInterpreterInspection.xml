@@ -1,0 +1,38 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/python/telemetry_analyzer.py</file>
+  <line>1</line>
+  <module>pulse-relay-game</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/python/telemetry_analyzer.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">无效的解释器</problem_class>
+  <description>未为项目配置 Python 解释器</description>
+  <highlighted_element>&quot;&quot;&quot;Booth telemetry analyzer for PULSE//RELAY exported JSON match logs. Converts exported booth runs...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>4905</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/python/balance_sim.py</file>
+  <line>1</line>
+  <module>pulse-relay-game</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/python/balance_sim.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">无效的解释器</problem_class>
+  <description>未为项目配置 Python 解释器</description>
+  <highlighted_element>&quot;&quot;&quot;Monte Carlo difficulty &amp; fairness simulator for PULSE//RELAY. Validates that the 90-second 3-pha...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>6076</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/python/tests/test_pulse_relay.py</file>
+  <line>1</line>
+  <module>pulse-relay-game</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/python/tests/test_pulse_relay.py" />
+  <problem_class id="PyInterpreterInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">无效的解释器</problem_class>
+  <description>未为项目配置 Python 解释器</description>
+  <highlighted_element>&quot;&quot;&quot;Pytest suite for PULSE//RELAY balance simulator and telemetry analyzer.&quot;&quot;&quot; from __future__ impor...</highlighted_element>
+  <language>Python</language>
+  <offset>0</offset>
+  <length>2932</length>
+</problem>
+</problems>

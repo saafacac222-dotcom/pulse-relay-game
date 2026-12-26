@@ -1,0 +1,82 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/python/telemetry_analyzer.py</file>
+  <line>105</line>
+  <module>pulse-relay-game</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/python/telemetry_analyzer.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">无效的类型提示定义和用法</problem_class>
+  <description>类型提示无效或引用的表达式类型不正确</description>
+  <highlighted_element>None</highlighted_element>
+  <language>Python</language>
+  <offset>14</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/python/balance_sim.py</file>
+  <line>175</line>
+  <module>pulse-relay-game</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/python/balance_sim.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">无效的类型提示定义和用法</problem_class>
+  <description>类型提示无效或引用的表达式类型不正确</description>
+  <highlighted_element>None</highlighted_element>
+  <language>Python</language>
+  <offset>14</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/python/tests/test_pulse_relay.py</file>
+  <line>16</line>
+  <module>pulse-relay-game</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/python/tests/test_pulse_relay.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">无效的类型提示定义和用法</problem_class>
+  <description>类型提示无效或引用的表达式类型不正确</description>
+  <highlighted_element>None</highlighted_element>
+  <language>Python</language>
+  <offset>47</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/python/tests/test_pulse_relay.py</file>
+  <line>24</line>
+  <module>pulse-relay-game</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/python/tests/test_pulse_relay.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">无效的类型提示定义和用法</problem_class>
+  <description>类型提示无效或引用的表达式类型不正确</description>
+  <highlighted_element>None</highlighted_element>
+  <language>Python</language>
+  <offset>40</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/python/tests/test_pulse_relay.py</file>
+  <line>32</line>
+  <module>pulse-relay-game</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/python/tests/test_pulse_relay.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">无效的类型提示定义和用法</problem_class>
+  <description>类型提示无效或引用的表达式类型不正确</description>
+  <highlighted_element>None</highlighted_element>
+  <language>Python</language>
+  <offset>43</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/python/tests/test_pulse_relay.py</file>
+  <line>41</line>
+  <module>pulse-relay-game</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/python/tests/test_pulse_relay.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">无效的类型提示定义和用法</problem_class>
+  <description>类型提示无效或引用的表达式类型不正确</description>
+  <highlighted_element>None</highlighted_element>
+  <language>Python</language>
+  <offset>47</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/python/tests/test_pulse_relay.py</file>
+  <line>72</line>
+  <module>pulse-relay-game</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/python/tests/test_pulse_relay.py" />
+  <problem_class id="PyTypeHintsInspection" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">无效的类型提示定义和用法</problem_class>
+  <description>类型提示无效或引用的表达式类型不正确</description>
+  <highlighted_element>None</highlighted_element>
+  <language>Python</language>
+  <offset>48</offset>
+  <length>4</length>
+</problem>
+</problems>

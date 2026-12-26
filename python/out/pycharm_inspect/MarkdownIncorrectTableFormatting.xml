@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/python/out/sample_recap.md</file>
+  <line>13</line>
+  <module>pulse-relay-game</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/python/out/sample_recap.md" />
+  <problem_class id="MarkdownIncorrectTableFormatting" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">表格式设置不正确</problem_class>
+  <description>表的格式不正确</description>
+  <highlighted_element>| Rank | Player | Score | Accuracy | Reaction | Seed | |---|---|---|---|---|---| | 1 | `ECHO` | 44,6...</highlighted_element>
+  <language>Markdown</language>
+  <offset>0</offset>
+  <length>311</length>
+</problem>
+</problems>

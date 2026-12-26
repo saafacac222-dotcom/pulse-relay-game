@@ -1,0 +1,46 @@
+[
+  {
+    "schemaVersion": "1.0.0",
+    "game": "PULSE//RELAY",
+    "seed": "PR-K9Q4-X2M7",
+    "playerTag": "SPARK",
+    "durationMs": 90000,
+    "score": 34280,
+    "accuracyPct": 91.2,
+    "avgReactionMs": 296,
+    "phaseScores": [9640, 10200, 14440]
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "game": "PULSE//RELAY",
+    "seed": "PR-K9Q4-X2M7",
+    "playerTag": "KAI",
+    "durationMs": 90000,
+    "score": 21840,
+    "accuracyPct": 82.4,
+    "avgReactionMs": 368,
+    "phaseScores": [6120, 6800, 8920]
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "game": "PULSE//RELAY",
+    "seed": "PR-M4R8-T7V2",
+    "playerTag": "ECHO",
+    "durationMs": 90000,
+    "score": 44620,
+    "accuracyPct": 94.8,
+    "avgReactionMs": 254,
+    "phaseScores": [12680, 13440, 18500]
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "game": "PULSE//RELAY",
+    "seed": "PR-P2N5-W6C9",
+    "playerTag": "ROOK",
+    "durationMs": 90000,
+    "score": 8940,
+    "accuracyPct": 68.0,
+    "avgReactionMs": 472,
+    "phaseScores": [2640, 2800, 3500]
+  }
+]

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PULSE//RELAY | Booth-Ready Esports Mini-Game</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a href="#arena-heading" class="skip-link visually-hidden">Skip to game arena</a>
+
+  <header class="topbar">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+        <polygon points="18,2 32,10 32,26 18,34 4,26 4,10" fill="#081427" stroke="#00aeef" stroke-width="2.5"></polygon>
+        <circle cx="18" cy="18" r="5" fill="#38f9d7"></circle>
+      </svg>
+      <div>
+        <span class="brand-title">PULSE//RELAY</span>
+        <span class="brand-sub">90s Tactical Booth Arena</span>
+      </div>
+    </div>
+
+    <nav class="toolbar" aria-label="Game controls">
+      <button type="button" id="btn-rules" class="btn btn-ghost" command="show-modal" commandfor="rules-dialog">Rules</button>
+      <button type="button" id="btn-leaderboard" class="btn btn-ghost" command="show-modal" commandfor="board-dialog">Leaderboard</button>
+      <button type="button" id="btn-mute" class="btn btn-ghost" aria-pressed="false">Sound: On</button>
+      <button type="button" id="btn-kiosk" class="btn btn-ghost" aria-pressed="false">Kiosk Auto-Reset: Off</button>
+    </nav>
+  </header>
+
+  <main class="shell">
+    <section class="hud" aria-label="Match telemetry">
+      <div class="hud-card">
+        <span class="hud-label">Score</span>
+        <strong id="hud-score" class="hud-value">0</strong>
+      </div>
+      <div class="hud-card">
+        <span class="hud-label">Combo</span>
+        <strong id="hud-combo" class="hud-value">0 (1×)</strong>
+      </div>
+      <div class="hud-card hud-phase">
+        <span class="hud-label">Phase</span>
+        <strong id="hud-phase" class="hud-value">READY</strong>
+      </div>
+      <div class="hud-card">
+        <span class="hud-label">Time Left</span>
+        <strong id="hud-time" class="hud-value">90.0s</strong>
+      </div>
+      <div class="hud-card hud-emp">
+        <span class="hud-label">EMP Charge</span>
+        <div class="emp-bar-wrap">
+          <progress id="hud-emp-bar" max="100" value="0" aria-label="EMP Charge"></progress>
+          <span id="hud-emp-text">0%</span>
+        </div>
+      </div>
+      <div class="hud-card">
+        <span class="hud-label">Accuracy</span>
+        <strong id="hud-acc" class="hud-value">100%</strong>
+      </div>
+    </section>
+
+    <div class="stage-wrap">
+      <h1 id="arena-heading" class="visually-hidden" tabindex="-1">PULSE//RELAY Interactive Esports Mini-Game Arena</h1>
+      <canvas id="arena" width="1200" height="720" aria-label="PULSE//RELAY tactical mini-game canvas. Click or tap targets inside the shrinking ring, avoid red X decoys and amber hazard sweeps, and press Space when EMP is 100% charged."></canvas>
+
+      <div id="overlay-menu" class="overlay">
+        <div class="hero-panel">
+          <p class="eyebrow">Event Booth Activation &bull; 90 Seconds &bull; Zero Install</p>
+          <h2 class="hero-title">PULSE//RELAY</h2>
+          <p class="hero-copy">
+            Step up, lock onto shrinking sweet-spot rings, read incoming sweep hazards, and race the
+            <strong>Champion Ghost</strong> on an identical Match Seed. Built for LCS/VCT/GDC booth queues with
+            instant 1-click resets and PyCharm-verified scoring fairness.
+          </p>
+
+          <div class="setup-row">
+            <div class="field">
+              <label for="player-tag">Player Tag</label>
+              <input id="player-tag" type="text" maxlength="12" value="GUEST" autocomplete="nickname">
+            </div>
+            <div class="field">
+              <label for="seed-input">Match Seed</label>
+              <input id="seed-input" type="text" maxlength="20" placeholder="Auto-generate">
+            </div>
+          </div>
+
+          <div class="cta-row">
+            <button type="button" id="btn-play" class="btn btn-primary">Play 90s Match</button>
+            <button type="button" id="btn-random-seed" class="btn btn-secondary">New Seed</button>
+            <button type="button" id="btn-toggle-attract" class="btn btn-ghost">Pause Background</button>
+          </div>
+
+          <p id="seed-status" class="hint-line">Match Seed ready &mdash; zero backend, 100% offline-capable.</p>
+        </div>
+      </div>
+
+      <div id="overlay-pause" class="overlay" hidden>
+        <div class="hero-panel compact">
+          <h2>Paused</h2>
+          <p class="hero-copy">Take a breather or reset cleanly for the next challenger.</p>
+          <div class="cta-row">
+            <button type="button" id="btn-resume" class="btn btn-primary">Resume</button>
+            <button type="button" id="btn-restart-pause" class="btn btn-secondary">Restart Seed</button>
+            <button type="button" id="btn-menu-pause" class="btn btn-ghost">Main Menu</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="arena-bottom-bar">
+        <button type="button" id="btn-emp" class="btn btn-emp" disabled>EMP Pulse [Space] &mdash; 0%</button>
+        <button type="button" id="btn-pause" class="btn btn-ghost" hidden>Pause [P]</button>
+        <span id="hud-seed-pill" class="seed-pill">SEED: &mdash;</span>
+      </div>
+    </div>
+
+    <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+  </main>
+
+  <footer class="footer">
+    <span>Built with JetBrains PyCharm 2025.2.1.1 &bull; Open Source MIT</span>
+    <span>100% Original Geometry &amp; Web Audio Synth &bull; Zero External Assets</span>
+  </footer>
+
+  <dialog id="rules-dialog" aria-labelledby="rules-title">
+    <h1 id="rules-title">How to Play (90 Seconds)</h1>
+    <ul class="rules-list">
+      <li><strong>Phase 1 &mdash; SNAP LOCK (0&ndash;30s):</strong> Click or tap pulsing hex-nodes when the outer ring tightens onto the border for <strong>PERFECT</strong> bonus points. <strong>Avoid red X decoys!</strong></li>
+      <li><strong>Phase 2 &mdash; UTILITY READ (30&ndash;60s):</strong> Snap amber diamond <strong>Defuse Relays</strong> while staying out of active amber sweep bands.</li>
+      <li><strong>Phase 3 &mdash; CLUTCH PROTOCOL (60&ndash;90s):</strong> Track moving magenta <strong>Core Breakers</strong> and trigger <strong>EMP Pulse</strong> (<code>Space</code>, <code>E</code>, Right-Click, or button) at 100% charge to purge decoys and hazards.</li>
+      <li><strong>Ghost Replay:</strong> Finishing a run saves your local Champion Ghost. Share or replay the same <code>?seed=</code> URL to race side-by-side!</li>
+    </ul>
+    <form method="dialog" class="dialog-actions">
+      <button value="close" class="btn btn-primary" autofocus>Got It</button>
+    </form>
+  </dialog>
+
+  <dialog id="board-dialog" aria-labelledby="board-title">
+    <h1 id="board-title">Local Booth Leaderboard</h1>
+    <div id="board-body"></div>
+    <div class="dialog-actions">
+      <button type="button" id="btn-export-all" class="btn btn-secondary">Export All Telemetry JSON</button>
+      <form method="dialog">
+        <button value="close" class="btn btn-primary" autofocus>Close</button>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog id="results-dialog" aria-labelledby="results-title">
+    <h1 id="results-title">Match Complete</h1>
+    <div id="results-body"></div>
+    <p id="kiosk-countdown" class="hint-line" hidden></p>
+    <div class="dialog-actions">
+      <button type="button" id="btn-race-ghost" class="btn btn-primary">Race This Seed Ghost</button>
+      <button type="button" id="btn-next-player" class="btn btn-secondary">Next Challenger (New Seed)</button>
+      <button type="button" id="btn-copy-link" class="btn btn-ghost">Copy Challenge Link</button>
+      <button type="button" id="btn-export-run" class="btn btn-ghost">Export JSON</button>
+      <form method="dialog">
+        <button value="close" class="btn btn-ghost">Close</button>
+      </form>
+    </div>
+  </dialog>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

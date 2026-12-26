@@ -1,0 +1,123 @@
+{
+  "seed": 2027,
+  "runs_per_profile": 2500,
+  "total_simulated_runs": 10000,
+  "profiles": {
+    "casual_fan": {
+      "profile": {
+        "name": "casual_fan",
+        "hit_rate": 0.62,
+        "perfect_rate": 0.22,
+        "decoy_mistake_rate": 0.14,
+        "hazard_hit_rate": 0.22,
+        "targets_attempted_p1": 22,
+        "relays_attempted_p2": 10,
+        "cores_attempted_p3": 10,
+        "emp_uses_p3": 1
+      },
+      "runs": 2500,
+      "mean_score": 4696.3,
+      "std_dev": 1314.6,
+      "p10": 3160,
+      "p50": 4570,
+      "p90": 6400,
+      "phase_mean": [
+        1804.6,
+        1673.9,
+        2434.6
+      ],
+      "rank_distribution": {
+        "ROOKIE RUNNER": 2500
+      }
+    },
+    "booth_regular": {
+      "profile": {
+        "name": "booth_regular",
+        "hit_rate": 0.78,
+        "perfect_rate": 0.38,
+        "decoy_mistake_rate": 0.08,
+        "hazard_hit_rate": 0.12,
+        "targets_attempted_p1": 28,
+        "relays_attempted_p2": 13,
+        "cores_attempted_p3": 13,
+        "emp_uses_p3": 2
+      },
+      "runs": 2500,
+      "mean_score": 12296.5,
+      "std_dev": 3024.2,
+      "p10": 9050,
+      "p50": 11870,
+      "p90": 16120,
+      "phase_mean": [
+        4346.9,
+        3689.2,
+        5177.8
+      ],
+      "rank_distribution": {
+        "ROOKIE RUNNER": 1300,
+        "ARENA CONTENDER": 1143,
+        "PRO CHALLENGER": 55,
+        "APEX CAPTAIN": 2
+      }
+    },
+    "competitive_gamer": {
+      "profile": {
+        "name": "competitive_gamer",
+        "hit_rate": 0.9,
+        "perfect_rate": 0.56,
+        "decoy_mistake_rate": 0.03,
+        "hazard_hit_rate": 0.05,
+        "targets_attempted_p1": 33,
+        "relays_attempted_p2": 16,
+        "cores_attempted_p3": 16,
+        "emp_uses_p3": 3
+      },
+      "runs": 2500,
+      "mean_score": 31290.4,
+      "std_dev": 9443.6,
+      "p10": 21640,
+      "p50": 29340,
+      "p90": 43300,
+      "phase_mean": [
+        10687.8,
+        8848.6,
+        12197.3
+      ],
+      "rank_distribution": {
+        "PRO CHALLENGER": 1212,
+        "APEX CAPTAIN": 873,
+        "RADIANT ACE": 292,
+        "ARENA CONTENDER": 123
+      }
+    },
+    "pro_challenger": {
+      "profile": {
+        "name": "pro_challenger",
+        "hit_rate": 0.96,
+        "perfect_rate": 0.74,
+        "decoy_mistake_rate": 0.01,
+        "hazard_hit_rate": 0.02,
+        "targets_attempted_p1": 36,
+        "relays_attempted_p2": 18,
+        "cores_attempted_p3": 19,
+        "emp_uses_p3": 3
+      },
+      "runs": 2500,
+      "mean_score": 65948.9,
+      "std_dev": 18418.8,
+      "p10": 43780,
+      "p50": 63870,
+      "p90": 92170,
+      "phase_mean": [
+        21071.4,
+        18766.8,
+        26300.2
+      ],
+      "rank_distribution": {
+        "RADIANT ACE": 2303,
+        "APEX CAPTAIN": 194,
+        "PRO CHALLENGER": 3
+      }
+    }
+  }
+}

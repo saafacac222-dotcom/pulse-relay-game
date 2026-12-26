@@ -1,0 +1,12 @@
+{
+  "name": "pulse-relay-game",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Booth-ready 90-second tactical esports mini-game with deterministic Match Seed ghost replay and JetBrains PyCharm telemetry suite.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/engine.test.mjs",
+    "check": "node --check js/prng.js && node --check js/audio.js && node --check js/scoring.js && node --check js/game.js && node --check js/main.js"
+  }
+}

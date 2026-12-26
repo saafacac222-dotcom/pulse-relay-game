@@ -1,0 +1,4 @@
+file=pulse_relay_demo_1080p_narrated.mp4
+duration_sec=100.60
+size_mb=3.35
+streams=2

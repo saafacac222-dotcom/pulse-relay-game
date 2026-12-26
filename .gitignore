@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+demo_video/*.mp3
+demo_video/*.wav
+demo_video/*.mp4
+demo_video/*.webm
+demo_video/raw/
+demo_video/frames/
+python/out/pycharm_inspect/.descriptions.xml
+python/out/pycharm_inspect/SpellCheckingInspection.xml

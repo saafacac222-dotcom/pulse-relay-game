@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/python/balance_sim.py</file>
+  <line>32</line>
+  <module>pulse-relay-game</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/python/balance_sim.py" />
+  <problem_class id="PyClassHasNoInitInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">类没有 `__init__` 方法</problem_class>
+  <description>类没有 __init__ 方法</description>
+  <highlighted_element>PlayerProfile</highlighted_element>
+  <language>Python</language>
+  <offset>6</offset>
+  <length>13</length>
+</problem>
+</problems>
